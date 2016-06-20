@@ -17,7 +17,7 @@ Welcome to the hyp-telecom wiki!
 - [ ] dynamic cart page
 - [ ] php for remove from cart
 
-###SL SERVICE PAGE
+### SL SERVICE PAGE
 - [] Initial page design
 - [] php script 4 sl service with necesary functionality 
 - [] actual php web service
