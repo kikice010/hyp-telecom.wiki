@@ -18,17 +18,19 @@ Welcome to the hyp-telecom wiki!
 - [ ] php for remove from cart
 
 ### SL SERVICE PAGE
-- [] Initial page design
-- [] php script 4 sl service with necesary functionality 
-- [] actual php web service
-- [] modify php scripts and js and add linked devices
-- [] finish page design
+- [ ] Initial page design
+- [ ] php script 4 sl service with necesary functionality 
+- [ ] actual php web service
+- [ ] modify php scripts and js and add linked devices
+- [ ] finish page design
+
 ### HOME PAGE
-- [] remove test and put actual data
-- [] chage css for text in blocks & 2nd carousel
-- [] css height of segments and check if all links are good
+- [ ] remove test and put actual data
+- [ ] chage css for text in blocks & 2nd carousel
+- [ ] css height of segments and check if all links are good
+
 ### SL SERVICES LIST PAGE
-- [] css 4 segments: segment height, text style and responsive font-size, breadcrumb
+- [ ] css 4 segments: segment height, text style and responsive font-size, breadcrumb
 
 
 
