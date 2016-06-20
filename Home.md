@@ -13,6 +13,7 @@ Welcome to the hyp-telecom wiki!
 ### CART PAGE
 - [x] Adding to cart
 - [x] static cart page
+- [ ] php get cart
 - [ ] dynamic cart page
 - [ ] php for remove from cart
 
