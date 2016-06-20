@@ -13,9 +13,10 @@ Welcome to the hyp-telecom wiki!
 ### CART PAGE
 - [x] Adding to cart
 - [x] static cart page
-- [ ] php get cart
-- [ ] dynamic cart page
+- [x] php get cart
+- [x] dynamic cart page
 - [ ] php for remove from cart
+- [ ] handle removal of item from cart on frontend
 
 ### SL SERVICE PAGE
 - [ ] Initial page design
