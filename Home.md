@@ -19,6 +19,7 @@ Welcome to the hyp-telecom wiki!
 - [ ] handle removal of item from cart on frontend
 
 ### SL SERVICE PAGE
+- [ ] update db
 - [ ] Initial page design
 - [ ] php script 4 sl service with necesary functionality 
 - [ ] actual php web service
