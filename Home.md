@@ -21,9 +21,10 @@ Welcome to the hyp-telecom wiki!
 ### SL SERVICE PAGE
 - [x] update db
 - [x] Initial page design
-- [ ] php script 4 sl service with necesary functionality 
-- [ ] actual php web service
-- [ ] modify php scripts and js and add linked devices
+- [x] php script 4 sl service with necesary functionality 
+- [x] actual php web service
+- [x] modify php scripts and js and add linked devices
+- [ ] js & ajax
 - [ ] finish page design
 
 ### HOME PAGE
