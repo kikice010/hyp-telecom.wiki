@@ -30,7 +30,7 @@ Welcome to the hyp-telecom wiki!
 - [ ] solve bug on items 3 and 5, not getting data
 
 ### SL SERVICES BY CATEGORY, THIS WAS NOT IN DESIGN DOCUMENT 
-- [ ] php web service
+- [x] php web service
 - [ ] initial design
 - [ ] js and ajax
 
