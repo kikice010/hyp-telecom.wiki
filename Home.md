@@ -47,4 +47,6 @@ Welcome to the hyp-telecom wiki!
 - [ ] position of breadcrumb line is not same on every page
 - [ ] add footer on every page 
 - [ ] switch the highlighted field in landmark when going to other pages
+- [ ] add categories to assistence services
+- [ ] change labels to filters at assistence list page
 - [ ] .... 
