@@ -31,13 +31,14 @@ Welcome to the hyp-telecom wiki!
 
 ### SL SERVICES BY CATEGORY, THIS WAS NOT IN DESIGN DOCUMENT 
 - [x] php web service
-- [ ] initial design
-- [ ] js and ajax
+- [x] initial design
+- [x] js and ajax
 
 ### HOME PAGE
 - [ ] remove test and put actual data
 - [ ] chage css for text in blocks & 2nd carousel
 - [ ] css height of segments and check if all links are good
+- [ ] handle contact form
 
 ### SL SERVICES LIST PAGE
 - [ ] css 4 segments: segment height, text style and responsive font-size, breadcrumb
