@@ -49,7 +49,7 @@ Welcome to the hyp-telecom wiki!
 - [ ] switch the highlighted field in landmark when going to other pages
 - [ ] add categories to assistence services
 - [ ] change labels to filters at assistence list page
-- [ ] add link towards device page for Samsung Galaxy device on home page (Find out more button)
-- [ ] make badge on cart not appear when items count is 0
-- [ ] show label in the shopping cart if no items in cart
+- [x] add link towards device page for Samsung Galaxy device on home page (Find out more button)
+- [x] make badge on cart not appear when items count is 0
+- [x] show label in the shopping cart if no items in cart
 - [ ] .... 
