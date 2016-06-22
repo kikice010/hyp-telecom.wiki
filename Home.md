@@ -29,6 +29,11 @@ Welcome to the hyp-telecom wiki!
 - [ ] modify db data
 - [ ] solve bug on items 3 and 5, not getting data
 
+### SL SERVICES BY CATEGORY, THIS WAS NOT IN DESIGN DOCUMENT 
+- [ ] php web service
+- [ ] initial design
+- [ ] js and ajax
+
 ### HOME PAGE
 - [ ] remove test and put actual data
 - [ ] chage css for text in blocks & 2nd carousel
