@@ -15,8 +15,8 @@ Welcome to the hyp-telecom wiki!
 - [x] static cart page
 - [x] php get cart
 - [x] dynamic cart page
-- [ ] php for remove from cart
-- [ ] handle removal of item from cart on frontend
+- [x] php for remove from cart
+- [x] handle removal of item from cart on frontend
 
 ### SL SERVICE PAGE
 - [x] update db
@@ -43,4 +43,7 @@ Welcome to the hyp-telecom wiki!
 - [ ] css 4 segments: segment height, text style and responsive font-size, breadcrumb
 
 
-
+### BUG FIX
+- [ ] position of breadcrumb line is not same on every page
+- [ ] add footer on every page 
+- [ ] .... 
