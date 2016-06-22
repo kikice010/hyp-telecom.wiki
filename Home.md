@@ -24,8 +24,10 @@ Welcome to the hyp-telecom wiki!
 - [x] php script 4 sl service with necesary functionality 
 - [x] actual php web service
 - [x] modify php scripts and js and add linked devices
-- [ ] js & ajax
-- [ ] finish page design
+- [x] js & ajax
+- [x] finish page design
+- [ ] modify db data
+- [ ] solve bug on items 3 and 5, not getting data
 
 ### HOME PAGE
 - [ ] remove test and put actual data
