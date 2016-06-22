@@ -27,7 +27,7 @@ Welcome to the hyp-telecom wiki!
 - [x] js & ajax
 - [x] finish page design
 - [ ] modify db data
-- [ ] solve bug on items 3 and 5, not getting data
+- [x] solve bug on items 3 and 5, not getting data
 
 ### SL SERVICES BY CATEGORY, THIS WAS NOT IN DESIGN DOCUMENT 
 - [x] php web service
