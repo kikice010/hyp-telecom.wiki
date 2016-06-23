@@ -37,9 +37,9 @@ Welcome to the hyp-telecom wiki!
 ### HOME PAGE
 - [ ] remove test and put actual data
 - [ ] chage css for text in blocks & 2nd carousel
-- [ ] css height of segments and check if all links are good
-- [ ] handle contact form
-- [ ] add contact php script and db table
+- [x] css height of segments and check if all links are good
+- [x] handle contact form
+- [x] add contact php script and db table
 
 ### SL SERVICES LIST PAGE
 - [ ] css 4 segments: segment height, text style and responsive font-size, breadcrumb
