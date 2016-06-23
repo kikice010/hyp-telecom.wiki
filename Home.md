@@ -26,9 +26,9 @@ Welcome to the hyp-telecom wiki!
 - [x] modify php scripts and js and add linked devices
 - [x] js & ajax
 - [x] finish page design
-- [ ] modify db data
+- [x] modify db data
 - [x] solve bug on items 3 and 5, not getting data
-- [ ] handle add to cart button click
+- [x] handle add to cart button click
 
 ### SL SERVICES BY CATEGORY, THIS WAS NOT IN DESIGN DOCUMENT 
 - [x] php web service
