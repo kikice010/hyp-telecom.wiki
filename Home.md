@@ -28,6 +28,7 @@ Welcome to the hyp-telecom wiki!
 - [x] finish page design
 - [ ] modify db data
 - [x] solve bug on items 3 and 5, not getting data
+- [ ] handle add to cart button click
 
 ### SL SERVICES BY CATEGORY, THIS WAS NOT IN DESIGN DOCUMENT 
 - [x] php web service
