@@ -36,8 +36,8 @@ Welcome to the hyp-telecom wiki!
 - [x] js and ajax
 
 ### HOME PAGE
-- [ ] remove test and put actual data
-- [ ] chage css for text in blocks & 2nd carousel
+- [x] remove test and put actual data
+- [x] chage css for text in blocks & 2nd carousel
 - [x] css height of segments and check if all links are good
 - [x] handle contact form
 - [x] add contact php script and db table
