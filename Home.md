@@ -55,4 +55,5 @@ Welcome to the hyp-telecom wiki!
 - [x] add link towards device page for Samsung Galaxy device on home page (Find out more button)
 - [x] make badge on cart not appear when items count is 0
 - [x] show label in the shopping cart if no items in cart
+- [ ] solve encoding problem on assistence pages
 - [ ] .... 
