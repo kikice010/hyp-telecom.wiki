@@ -43,7 +43,7 @@ Welcome to the hyp-telecom wiki!
 - [x] add contact php script and db table
 
 ### SL SERVICES LIST PAGE
-- [ ] css 4 segments: segment height, text style and responsive font-size, breadcrumb
+- [x] css 4 segments: segment height, text style and responsive font-size, breadcrumb
 
 
 ### BUG FIX
@@ -55,5 +55,4 @@ Welcome to the hyp-telecom wiki!
 - [x] add link towards device page for Samsung Galaxy device on home page (Find out more button)
 - [x] make badge on cart not appear when items count is 0
 - [x] show label in the shopping cart if no items in cart
-- [ ] solve encoding problem on assistence pages
-- [ ] .... 
+- [x] solve encoding problem on assistence pages 
